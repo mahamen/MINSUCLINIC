@@ -1,0 +1,347 @@
+/* Reset some default styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body styles */
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(74, 74, 56);
+    background-image: url('users/minsu_front.jpg');
+    background-size: cover;
+}
+
+/* Global styles */
+.main-sidebar{
+    background-color: #243828;
+}
+.main-header.navbar{
+    background-color: #243828;
+}
+.brandlink.logoswitch{
+    background-color: #243828;
+}
+.main-footer.fixed-bottom{
+    background-color: #243828;
+}
+a {
+    color: #efefef;
+    text-decoration: none;
+    background-color: transparent;
+}
+
+body>.wrapper>.content-wrapper {
+    
+    background-color: #5b715c;
+    opacity: 0.8;
+}
+/* Login box styles */
+.login-box {
+    width: 430px;
+}
+
+.content-header h1 {
+    font-size: 1.8rem;
+    margin: 0;
+    
+}
+
+.container, .container-fluid, .container-lg, .container-md, .container-sm, .container-xl {
+    width: 100%;
+    padding-right: 7.5px;
+    padding-left: 7.5px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.dark-mode .bg-info {
+    background-color: #004225 !important;
+}
+.dark-mode .bg-purple {
+    background-color: #243D25 !important;
+}
+.dark-mode .bg-fuchsia {
+    background-color: #C5D7BD !important;
+}
+.dark-mode .bg-maroon {
+    background-color: #9FB8AD !important;
+}
+
+.small-box .icon {
+    color: rgba(0, 0, 0, .8);
+    z-index: 0;
+}
+/* System logo styles */
+#system-logo {
+    width: 5em !important;
+    height: 5em !important;
+    object-fit: cover;
+    object-position: center center;
+}
+
+.dark-mode .card-primary.card-outline {
+    border-top: 3px solid #858786;
+}
+.card-outline.card-primary {
+    border-color: #858786;
+}
+
+/* Input field styles */
+.input-group-text {
+    background-color: #ffffff;
+    border: none;
+}
+
+.input-group-text .fas {
+    color: #666666;
+}
+
+/* Button styles */
+
+
+.btn-primary:hover {
+    background-color: #006400;
+    border-color: #006400;
+}
+.text-center.h2{
+    font-family: 'Times New Roman', Times, serif;
+}
+.login-box-msg{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* Error message styles */
+.text-danger {
+    color: #ff0000;
+    text-align: center;
+}
+
+ 
+
+/* Login card body */
+.card-outline.card-primary .card-body {
+    background-color: rgba(21, 46, 18, 0.3); /* Light green background color */
+}
+
+/* Transparent login box */
+.login-box {
+    background-color: rgba(38, 65, 34, 0.6); /* White color with 0.6 opacity */
+    backdrop-filter: blur(3px);
+    border-radius: 10px; /* Rounded corners */
+    padding: 20px; /* Add some padding */
+}
+
+/* Alert message styles */
+.alert {
+    padding: 0.75rem 1.25rem;
+    margin-bottom: 1rem;
+    border-radius: 0.25rem;
+    color: #155724;
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+}
+
+/* Form styles */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+/* Table styles */
+.table {
+    width: 100%;
+    margin-bottom: 1rem;
+    color: #212529;
+}
+
+/* Card styles */
+.card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    word-wrap: break-word;
+    background-color: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.125);
+    border-radius: 0.25rem;
+}
+
+/* Button styles */
+.btn {
+    display: inline-block;
+    font-weight: 400;
+    color: #212529;
+    text-align: center;
+    vertical-align: middle;
+    user-select: none;
+    background-color: transparent;
+    border: 1px solid transparent;
+    padding: 0.375rem 0.75rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    border-radius: 0.25rem;
+    transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+/* Button hover state */
+.btn:hover {
+    color: #fff;
+    background-color: #2c392f;
+    border-color: #1d4b32;
+    text-decoration: none;
+}
+
+/* Input styles */
+
+
+/* Select element styles */
+.select {
+    width: 100%;
+    padding: 0.375rem 0.75rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #495057;
+    background-color: #fff;
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+/* Card title styles */
+.card-title {
+    margin-bottom: 0.75rem;
+}
+
+/* Card header styles */
+.card-header {
+    background: #1e3021 linear-gradient(180deg, #415c41, #2a5d54) repeat-x !important;
+    color: #fff;
+    
+}
+.dark-mode .sidebar-dark-primary .nav-sidebar>.nav-item>.nav-link.active, .dark-mode .sidebar-light-primary .nav-sidebar>.nav-item>.nav-link.active {
+    background-color: #485c45;
+    color: #fff;
+}
+
+.table-responsive {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    
+}
+.dark-mode .btn-primary {
+    color: #fff;
+    background-color: #0f3720;
+    border-color: #0f3720;
+    box-shadow: none;
+}
+.btn:not(:disabled):not(.disabled) {
+    cursor: pointer;
+}
+.rounded-0 {
+    border-radius: 0 !important;
+}
+.btn-block {
+    display: block;
+    width: 100%;
+}
+/* Card body styles */
+.card-body {
+    flex: 1 1 auto;
+    padding: 1.25rem;
+    background-color: rgba(127, 158, 113, 0.4);
+}
+colgroup {
+    background: #1e3021 linear-gradient(180deg, #415c41, #2a5d54) repeat-x !important;
+    color: #fff;
+}
+.dark-mode .bg-gradient-primary {
+    background: #1e3021 linear-gradient(180deg, #415c41, #2a5d54) repeat-x !important;
+    color: #fff;
+}
+
+.dark-mode .btn-primary {
+    color: #fff;
+    background-color: #618264;
+    border-color: #163020;
+    box-shadow: none;
+    
+}
+.dark-mode .page-item.active .page-link {
+    background-color: #618264;
+    color: #fff;
+}
+.dark-mode .bg-primary {
+    background-color: #17594A !important;
+}
+.dark-mode .custom-file-label, .dark-mode .custom-file-label::after, .dark-mode .form-control:not(.form-control-navbar):not(.form-control-sidebar):not(.is-invalid):not(:focus) {
+    border-color: #789461;
+}
+/* Table header styles */
+.table thead th {
+    vertical-align: bottom;
+    border-bottom: 2px solid #dee2e6;
+}
+
+/* Table body styles */
+.table tbody td {
+    vertical-align: top;
+    border-top: 1px solid #dee2e6;
+}
+
+/* Table striped row styles */
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* Table bordered styles */
+.table-bordered {
+    border: 1px solid #dee2e6;
+}
+
+/* Button tool styles */
+.btn-tool {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+/* Button icon styles */
+.btn i {
+    vertical-align: middle;
+}
+
+/* Form row styles */
+.row {
+    margin-right: -15px;
+    margin-left: -15px;
+}
+
+/* Form column styles */
+.col-md-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+}
+
+/* Success message alert styles */
+.alert-success {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+}
+
+/* Card outline styles */
+.card-outline {
+    border-style: solid;
+    border-width: 1px;
+}
+
+/* Rounded corners styles */
+.rounded-0 {
+    border-radius: 0 !important;
+}
+
+/* Shadow effect styles */
+.shadow {
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .15) !important;
+}

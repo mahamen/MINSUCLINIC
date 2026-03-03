@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About</title>
+<link rel="stylesheet" href="about.css">
+
+</head>
+<body>
+<div class="container">
+    <h1>MINSU Clinic's Management System</h1>
+    
+    <h2>OVERVIEW</h2>
+    <p>This project aims to revolutionize the healthcare system within Mindoro State University through the implementation of a comprehensive Clinic Management System (CMS). With the increasing complexity of patient care and administrative tasks, there is an urgent need for a centralized platform that streamlines processes, enhances efficiency, and improves overall patient experience.</p>
+
+    <h2>OBJECTIVES</h2>
+    <ul>
+        <li>Streamline processes and enhance efficiency in clinic management.</li>
+        <li>Improve patient experience and satisfaction.</li>
+        <li>Address existing challenges faced by the university's clinics.</li>
+        <li>Optimize workflow within the clinics.</li>
+        <li>Enhance the quality of patient care through improved access to medical information.</li>
+        <!-- Add more objectives as needed -->
+    </ul>
+
+    <h2>FEATURES</h2>
+    <ul>
+        <li>Medicine Management</li>
+        <li>Medicine Details Management</li>
+        <li>Patient Management</li>
+        <li>Prescription Management</li>
+        <li>Patient History</li>
+        <li>Report Generation</li>
+        <li>Appointment Management</li>
+       
+    </ul>
+
+    <h2>ACCESS CONTROL</h2>
+    <p>This MINSU Clinic's Management System is only accessible to the clinic's management. It requires system users to log in with their valid credentials to gain access to the features and functionalities of the system.</p>
+
+    <h2>FUNCTIONALITY DETAILS</h2>
+    <ul>
+        <li><strong>Medicine Management:</strong> Store and manage the list of medicines, including details such as medicine name, dosage, and quantity.</li>
+        <li><strong>Medicine Details Management:</strong> Store and manage detailed information about each medicine, including its composition, side effects, and usage instructions.</li>
+        <li><strong>Patient Management:</strong> Store and manage patient information, including personal details, medical history, and visit records.</li>
+        <li><strong>Prescription Management:</strong> Create and manage prescriptions for patients based on their diagnosis or specific illness.</li>
+        <li><strong>Patient History:</strong> Maintain a record of all patient visits and interactions with the clinic.</li>
+        <li><strong>Report Generation:</strong> Generate printable and downloadable PDF reports for patient visits records and diseases records.</li>
+        <li><strong>Appointment Management:</strong> The feature enables users to schedule, list, and edit appointments, including selecting date and time slots, displaying patient details, and updating appointment information.</li>
+    </ul>   
+
+    <h2>BENEFITS</h2>
+    <ul>
+        <li><strong>Efficiency:</strong>E Automate administrative tasks and streamline processes, leading to shorter wait times and improved patient flow.</li>
+        <li><strong>Accessibility:</strong> Provide healthcare providers with instant access to comprehensive patient histories and medical information, facilitating more informed decision-making.</li>
+        <li><strong>Patient-Centered Care:</strong> Ensure continuity of care and enhance overall patient experience by prioritizing patient-centered care.</li>
+      
+    </ul>
+
+   
+    <div class="container">
+    <h1>Meet Our Developers</h1>
+    <div class="photo-boxes">
+        <div class="photo-box" id="developer1" onclick="toggleDeveloperDetails('developer1', 'CHYNNA C. ALEMANIA', 'BSIT - 2F3', 'Silonay, Calapan City, Oriental Mindoro, Philippines', 'Mindoro State University', 'chynnaalemania50@gmail.com')">
+            <img class="photo" src="users/chynna.jpg" alt="Developer 1">
+            <div class="photo-description">Chynna C. Alemania</div>
+        </div>
+        <div class="photo-box" id="developer2" onclick="toggleDeveloperDetails('developer2', 'GWEN M. BASCONCILLO', 'BSIT - 2F3', 'Parang, Calapan City, Oriental Mindoro, Philippines', 'Mindoro State University', 'moanabasconcillo@gmail.com')">
+            <img class="photo" src="users/gwen.jpg" alt="Developer 2">
+            <div class="photo-description">Gwen M. Basconcillo</div>
+        </div>
+        <div class="photo-box" id="developer3" onclick="toggleDeveloperDetails('developer3', 'GYBRIELLE NICOLE GACILO', 'BSIT - 2F3', 'Comunal, Calapan City, Oriental Mindoro, Philippines', 'Mindoro State University', 'nicole.gybrielle3@gmail.com')">
+            <img class="photo" src="users/gybrielle.jpg" alt="Developer 3">
+            <div class="photo-description">Gybrielle Nicole Gacilo</div>
+        </div>
+        <div class="photo-box" id="developer4" onclick="toggleDeveloperDetails('developer4', 'MARIA HANAH G. MENDOZA', 'BSIT - 2F3', 'Parang, Calapan City, Oriental Mindoro, Philippines', 'Mindoro State University', 'hanahmendoza78@gmail.com')">
+            <img class="photo" src="users/hanah.jpg" alt="Developer 4">
+            <div class="photo-description">Maria Hanah G. Mendoza</div>
+        </div>
+        <!-- Add more photo-boxes for other developers -->
+    </div>
+</div>
+
+<div id="developer-details" class="developer-details">
+    <h2 id="developer-name"></h2>
+    <p id="developer-year_section"></p>
+    <p id="developer-address"></p>
+    <p id="developer-school"></p>
+    <p id="developer-email"></p>
+</div>
+
+<script>
+    function toggleDeveloperDetails(developerId, name, year_section, address, school, email) {
+        const developerName = document.getElementById('developer-name');
+        const developerYearSection = document.getElementById('developer-year_section');
+        const developerAddress = document.getElementById('developer-address');
+        const developerSchool = document.getElementById('developer-school');
+        const developerEmail = document.getElementById('developer-email');
+
+        // Check if the developer details are already visible
+        const developerDetails = document.getElementById('developer-details');
+        const isVisible = developerDetails.style.display === 'block';
+
+        // If the details are visible and the same developer photo was clicked again, hide the details
+        if (isVisible && developerDetails.dataset.developerId === developerId) {
+            developerDetails.style.display = 'none';
+            return;
+        }
+
+        developerName.innerHTML = "<strong>" + name + "</strong>";
+        developerYearSection.innerHTML = "<strong>Year & Section:</strong> " + year_section;
+        developerAddress.innerHTML = "<strong>Address:</strong> " + address;
+        developerSchool.innerHTML = "<strong>School:</strong> " + school;
+        developerEmail.innerHTML = "<strong>Email:</strong> " + email;
+
+        developerDetails.dataset.developerId = developerId;
+        developerDetails.style.display = 'block';
+    }
+</script>
+
+    
+    
+    
+
+</body>
+</html>

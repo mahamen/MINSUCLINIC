@@ -1,0 +1,86 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(74, 74, 56);
+    margin: 0;
+    padding: 0;
+    background-image: url('users/minsu_front.jpg');
+}
+
+.container {
+    max-width: 800px; /* Increase max-width for a larger container */
+    margin: 30px auto;
+    padding: 20px;
+    background-size: cover;
+    background-position: center;
+    background-color: rgba(56, 82, 46, 0.9); /* Beige with 0.4 opacity */
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    color: rgb(250, 255, 253); /* Change text color to white */
+    text-align: justify;
+    font-size: 15px; /* Increase font size for the container */
+}
+.section-details {
+    display: none;
+    margin-top: 10px;
+}
+h1 {
+    color: #f1f1f1;
+    text-align: center;
+}
+
+h2{
+    color: rgb(255, 252, 252);
+    text-align: center;
+}
+
+.description {
+    margin-bottom: 20px;
+}
+
+.photo-boxes {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.photo-box {
+    position: relative;
+    width: 23%;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.photo {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.photo-box:hover .photo {
+    transform: scale(1.1);
+}
+
+.photo-description {
+    display: none;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    font-size: 12px;
+    text-align: center;
+}
+
+.photo-box:hover .photo-description {
+    display: block;
+}
+
+.photo-description.show {
+    display: block;
+}
+
